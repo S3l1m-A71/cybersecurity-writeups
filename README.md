@@ -20,7 +20,7 @@ This repository mainly serves as:
 
 ## Folders
 - `01-Malware-Analysis/` – Reverse engineering notes, unpacking, and config extraction (Ghidra, x32dbg, REMnux)
-- `02-DFIR/` – Sherlock cases, LetsDefend alerts, and forensic timeline investigations
-- `03-Penetration-Testing/` – Retired HTB machines and Active Directory attack paths
+- `02-Penetration-Testing/` – Retired HTB machines and Active Directory attack paths
+- `03-DFIR/` – Sherlock cases, LetsDefend alerts, and forensic timeline investigations
 
 *(Note: I only publish write-ups for retired challenges, and I never upload live malware binaries—only my notes, screenshots, and YARA rules.)*
